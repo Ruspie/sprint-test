@@ -1,8 +1,5 @@
 package com.example.sprint_test;
 
-import com.example.sprint_test.service.PrototypeService;
-import com.example.sprint_test.service.SingletonService;
-import com.example.sprint_test.service.TestController;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.SpringApplication;

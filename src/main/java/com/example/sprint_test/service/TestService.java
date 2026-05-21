@@ -12,7 +12,7 @@ import java.util.Random;
 @Service
 @RequiredArgsConstructor
 @Scope("prototype")
-public class TestController {
+public class TestService {
 
     @Setter
     @Getter

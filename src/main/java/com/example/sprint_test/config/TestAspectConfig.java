@@ -13,7 +13,7 @@ public class TestAspectConfig {
 
     private final Logger log = LoggerFactory.getLogger(TestAspectConfig.class);
 
-    @Pointcut("execution(* com.example.sprint_test.service.TestController.*(..))")
+    @Pointcut("execution(* com.example.sprint_test.service.TestService.*(..))")
     public void testControllerMethods() {
 
     }
@@ -64,7 +64,7 @@ public class TestAspectConfig {
         }
     }
 
-    @Pointcut("execution(* com.example.sprint_test.service.TestController.*(..))")
+    @Pointcut("execution(* com.example.sprint_test.service.TestService.*(..))")
     public void newTestControllerMethod() {
         log.info("test222");
     }

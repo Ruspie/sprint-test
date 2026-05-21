@@ -1,8 +1,8 @@
 package com.example.sprint_test.interceptor;
 
+import jakarta.annotation.Nullable;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import org.jspecify.annotations.Nullable;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.web.servlet.HandlerInterceptor;
@@ -12,7 +12,7 @@ public class MyInterceptor implements HandlerInterceptor {
 
     private final Logger logger = LoggerFactory.getLogger(MyInterceptor.class);
 
-    @Override
+    /*@Override
     public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {
         logger.info("preHandle called");
 
@@ -27,5 +27,5 @@ public class MyInterceptor implements HandlerInterceptor {
     @Override
     public void afterCompletion(HttpServletRequest request, HttpServletResponse response, Object handler, @Nullable Exception ex) throws Exception {
         logger.info("afterCompletion called");
-    }
+    }*/
 }
